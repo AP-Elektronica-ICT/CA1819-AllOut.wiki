@@ -3,7 +3,7 @@
 Angular is an easy-to-use framework for creating visually stimulating web applications according to the rules of material design.
 
 ## Ionic
-![ionicframework.com](https://hackster.imgix.net/uploads/attachments/183867/ionic.png?auto=compress&w=900&h=675&fit=min&fm=jpg)
+![ionicframework.com](https://hackster.imgix.net/uploads/attachments/183867/ionic.png?auto=compress&w=900&h=675&fit=min&fm=jpg) </br>
 The Ionic framework allows angular applications to be ported into native mobile apps.
 
 ## ASP.net Core
