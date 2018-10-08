@@ -1,7 +1,15 @@
+## Angular
 ![angular.io](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Angular_full_color_logo.svg/250px-Angular_full_color_logo.svg.png)
+Angular is an easy-to-use framework for creating visually stimulating web applications according to the rules of material design.
 
+## Ionic
 ![ionicframework.com](https://hackster.imgix.net/uploads/attachments/183867/ionic.png?auto=compress&w=900&h=675&fit=min&fm=jpg)
+The Ionic framework allows angular applications to be ported into native mobile apps.
 
-![asp.net](https://i2.wp.com/www.ryadel.com/wp-content/uploads/2017/08/ASP.NET-Core-Logo-blue.png?fit=750%2C250&ssl=1)
+## ASP.net Core
+![asp.net](https://miro.medium.com/max/788/1*K8-NHsRRBuUpuzphdkZ6MQ.png)
+ASP.net Core is a framework that allows for good, easy database design.
 
-![azure.microsoft.com](https://pbs.twimg.com/profile_images/912319368947740675/dIwXayrh_400x400.jpg)
+## Microsoft Azure
+![azure.microsoft.com](https://www.tallan.com/wp-content/uploads/2018/05/Azure-Icon.png)
+Microsoft Azure is a web host that allows the database to be hosted. Users are dynamically charged.
